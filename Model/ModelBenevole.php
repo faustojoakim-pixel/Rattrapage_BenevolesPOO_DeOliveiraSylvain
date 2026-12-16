@@ -76,7 +76,7 @@ class ModelBenevole extends Model
         }
     }
 
-    // Un seul bénévole via son email (tableau associatif ou false)
+    // Un seul bénévole via son email 
     public function findByEmail(): array|bool
     {
         try {
@@ -91,7 +91,7 @@ class ModelBenevole extends Model
         }
     }
 
-    // Enregistrer un bénévole (le mot de passe doit déjà être haché)
+    // Enregistrer un bénévole 
     public function add(): void
     {
         try {
